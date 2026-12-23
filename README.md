@@ -4,9 +4,9 @@
 
 ## About Me
 
-My background in Chemical Engineering and graduate studies at Sharif University of Technology brings together process systems engineering, computational modeling, and scientific programming.
+I hold an M.Sc. in Process Systems Engineering from Sharif University of Technology and a B.E. in Chemical Engineering. My work brings together process systems engineering, computational modeling, and scientific programming.
 
-My master's research focuses on developing a digital twin for MEA-based CO₂ capture processes.
+My master's research focused on developing a digital twin for MEA-based CO₂ capture processes.
 
 ## Research Interests
 
@@ -42,7 +42,7 @@ Python integration with Aspen Custom Modeler for dynamic simulation automation a
 ## Education
 
 **Sharif University of Technology**  
-M.Sc. studies — Process Systems Engineering
+M.Sc. — Process Systems Engineering
 
 **Isfahan University of Technology**  
 B.E. — Chemical Engineering
