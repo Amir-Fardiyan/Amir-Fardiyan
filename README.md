@@ -1,16 +1,53 @@
-## Hi there 👋
+# Amir Fardiyan
 
-<!--
-**Amir-Fardiyan/Amir-Fardiyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Process Systems Engineering · Scientific Computing**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background in Chemical Engineering and graduate studies at Sharif University of Technology brings together process systems engineering, computational modeling, and scientific programming.
+
+My master's research focuses on developing a digital twin for MEA-based CO₂ capture processes.
+
+## Research Interests
+
+- Digital Twins
+- Dynamic Process Modeling and Simulation
+- Surrogate Modeling
+- Numerical Methods
+- Computational Fluid Dynamics
+- Carbon Capture
+
+## Technical Skills
+
+| Area | Tools and languages |
+| --- | --- |
+| Scientific computing and programming | Python, C++, MATLAB, NumPy |
+| Data management | SQL, InfluxDB |
+| Process simulation | Aspen Dynamics, Aspen Plus, Aspen HYSYS, OLGA |
+| Modeling and optimization | COMSOL, GAMS |
+
+## Featured Projects
+
+### [Numerical Mathematics](https://github.com/Amir-Fardiyan/Numerical-Mathematics)
+
+Python implementations of numerical solvers, nonlinear systems, interpolation, and scientific computing methods.
+
+*Python · NumPy · Numerical Analysis*
+
+### [AspenDynamics Bridge](https://github.com/Amir-Fardiyan/AspenDynamics-Bridge)
+
+Python integration with Aspen Custom Modeler for dynamic simulation automation and time-series data acquisition.
+
+*Python · Aspen · InfluxDB · Process Simulation*
+
+## Education
+
+**Sharif University of Technology**  
+M.Sc. studies — Process Systems Engineering
+
+**Isfahan University of Technology**  
+B.E. — Chemical Engineering
+
+---
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/amir-fardiyan-717256216/)
