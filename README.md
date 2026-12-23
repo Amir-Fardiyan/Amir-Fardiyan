@@ -15,13 +15,12 @@ My master's research focuses on developing a digital twin for MEA-based CO₂ ca
 - Surrogate Modeling
 - Numerical Methods
 - Computational Fluid Dynamics
-- Carbon Capture
 
 ## Technical Skills
 
 | Area | Tools and languages |
 | --- | --- |
-| Scientific computing and programming | Python, C++, MATLAB, NumPy |
+| Scientific computing and programming | Python, C++, MATLAB |
 | Data management | SQL, InfluxDB |
 | Process simulation | Aspen Dynamics, Aspen Plus, Aspen HYSYS, OLGA |
 | Modeling and optimization | COMSOL, GAMS |
