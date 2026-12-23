@@ -23,7 +23,7 @@ My master's research focused on developing a digital twin for MEA-based CO₂ ca
 | Scientific computing and programming | Python, C++, MATLAB |
 | Data management | SQL, InfluxDB |
 | Process simulation | Aspen Dynamics, Aspen Plus, Aspen HYSYS, OLGA |
-| Modeling and optimization | COMSOL, GAMS |
+| Modeling and optimization | GAMS, Pyomo |
 
 ## Featured Projects
 
